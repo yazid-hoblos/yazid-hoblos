@@ -1,4 +1,4 @@
-<a href="#genbank-record">
+<a href="#user-content-genbank-record">
   <picture>
     <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="profile/banner-dark.svg">
     <source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="profile/banner-light.svg">
@@ -71,7 +71,7 @@
   <source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="profile/activity-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="profile/phone/activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/phone/activity-light.svg">
-  <img src="profile/activity-light.svg" alt="My GitHub activity: contributions in the last year and since 2023, the longest and current streaks, stars, pull requests, issues and repositories contributed to, and my contributions day by day over the last 30 days." width="100%"><a href="#genbank-record"><img id="genbank-record" src="profile/anchor.svg" alt="GenBank record"></a>
+  <img src="profile/activity-light.svg" alt="My GitHub activity: contributions in the last year and since 2023, the longest and current streaks, stars, pull requests, issues and repositories contributed to, and my contributions day by day over the last 30 days." width="100%"><a href="#user-content-genbank-record"><img id="genbank-record" src="profile/anchor.svg" alt="GenBank record"></a>
 </picture>
 
 <picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="profile/headings/record-dark.svg"><source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="profile/headings/record-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/phone/headings/record-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/phone/headings/record-light.svg"><img src="profile/headings/record-light.svg" alt="GenBank Record" width="100%"></picture>
