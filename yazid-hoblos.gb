@@ -1,0 +1,23 @@
+LOCUS       YAZID_HOBLOS              39 bp    DNA     linear
+DEFINITION  Yazid Hoblos: bioinformatician.
+ACCESSION   yazid-hoblos.github.io
+VERSION     yhoblos.2026
+KEYWORDS    systems biology; multi-omics; protein language models;
+            foundation models; reproducible pipelines.
+ORGANISM    Homo sapiens
+FEATURES             Location/Qualifiers
+     source          1..39
+                     /organism="Homo sapiens"
+                     /mol_type="other DNA"
+     CDS             1..39
+                     /gene="YAZ"
+                     /codon_start=1
+                     /transl_except=(pos:22..24,aa:Pyl)
+                     /transl_except=(pos:31..33,aa:Pyl)
+                     /note="SAR reads as Glu or Gln (Z) and RAY as Asn or Asp
+                     (B). TAG, a stop in the standard code, is read as
+                     pyrrolysine (O), as in Methanosarcina."
+                     /translation="MYAZIDHOBLOS"
+ORIGIN
+        1 atgtatgcts arattgatca ttagrayctg tagtcttaa
+//
