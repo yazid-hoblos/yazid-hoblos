@@ -22,41 +22,41 @@
 <text class="mono ax" x="1000" y="226" text-anchor="end">51 contributions</text>
 <line x1="0" x2="1000" y1="392.5" y2="392.5" stroke="#d2d4c9"/>
 <linearGradient id="under" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1f6b4f" stop-opacity=".22"/><stop offset="1" stop-color="#1f6b4f" stop-opacity="0"/></linearGradient>
-<path class="fill" d="M8.0 392.0C19.3 389.8 30.6 385.3 41.9 385.3C53.2 385.3 64.6 392.0 75.9 392.0C87.2 392.0 98.5 392.0 109.8 392.0C121.1 392.0 132.4 392.0 143.7 392.0C155.0 392.0 166.3 372.0 177.7 372.0C189.0 372.0 200.3 382.0 211.6 385.3C222.9 388.7 234.2 392.0 245.5 392.0C256.8 392.0 268.1 392.0 279.4 392.0C290.8 392.0 302.1 392.0 313.4 392.0C324.7 392.0 336.0 392.0 347.3 392.0C358.6 392.0 369.9 385.3 381.2 385.3C392.6 385.3 403.9 392.0 415.2 392.0C426.5 392.0 437.8 392.0 449.1 392.0C460.4 392.0 471.7 392.0 483.0 392.0C494.3 392.0 505.7 392.0 517.0 392.0C528.3 392.0 539.6 392.0 550.9 392.0C562.2 392.0 573.5 392.0 584.8 392.0C596.1 392.0 607.4 272.0 618.8 272.0C630.1 272.0 641.4 392.0 652.7 392.0C664.0 392.0 675.3 349.8 686.6 332.0C697.9 314.2 709.2 285.3 720.6 285.3C731.9 285.3 743.2 378.7 754.5 385.3C765.8 392.0 777.1 392.0 788.4 392.0C799.7 392.0 811.0 392.0 822.3 392.0C833.7 392.0 845.0 392.0 856.3 392.0C867.6 392.0 878.9 392.0 890.2 392.0C901.5 392.0 912.8 385.3 924.1 385.3C935.4 385.3 946.8 392.0 958.1 392.0C969.4 392.0 980.7 392.0 992.0 392.0L992.0 392L8.0 392Z" fill="url(#under)"/>
-<path class="line" d="M8.0 392.0C19.3 389.8 30.6 385.3 41.9 385.3C53.2 385.3 64.6 392.0 75.9 392.0C87.2 392.0 98.5 392.0 109.8 392.0C121.1 392.0 132.4 392.0 143.7 392.0C155.0 392.0 166.3 372.0 177.7 372.0C189.0 372.0 200.3 382.0 211.6 385.3C222.9 388.7 234.2 392.0 245.5 392.0C256.8 392.0 268.1 392.0 279.4 392.0C290.8 392.0 302.1 392.0 313.4 392.0C324.7 392.0 336.0 392.0 347.3 392.0C358.6 392.0 369.9 385.3 381.2 385.3C392.6 385.3 403.9 392.0 415.2 392.0C426.5 392.0 437.8 392.0 449.1 392.0C460.4 392.0 471.7 392.0 483.0 392.0C494.3 392.0 505.7 392.0 517.0 392.0C528.3 392.0 539.6 392.0 550.9 392.0C562.2 392.0 573.5 392.0 584.8 392.0C596.1 392.0 607.4 272.0 618.8 272.0C630.1 272.0 641.4 392.0 652.7 392.0C664.0 392.0 675.3 349.8 686.6 332.0C697.9 314.2 709.2 285.3 720.6 285.3C731.9 285.3 743.2 378.7 754.5 385.3C765.8 392.0 777.1 392.0 788.4 392.0C799.7 392.0 811.0 392.0 822.3 392.0C833.7 392.0 845.0 392.0 856.3 392.0C867.6 392.0 878.9 392.0 890.2 392.0C901.5 392.0 912.8 385.3 924.1 385.3C935.4 385.3 946.8 392.0 958.1 392.0C969.4 392.0 980.7 392.0 992.0 392.0" pathLength="1"/>
-<circle class="dot" cx="8.0" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.20s"/>
-<circle class="dot" cx="41.9" cy="385.3" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.25s"/>
+<path class="fill" d="M8.0 385.3C19.3 387.6 30.6 392.0 41.9 392.0C53.2 392.0 64.6 392.0 75.9 392.0C87.2 392.0 98.5 392.0 109.8 392.0C121.1 392.0 132.4 372.0 143.7 372.0C155.0 372.0 166.3 382.0 177.7 385.3C189.0 388.7 200.3 392.0 211.6 392.0C222.9 392.0 234.2 392.0 245.5 392.0C256.8 392.0 268.1 392.0 279.4 392.0C290.8 392.0 302.1 392.0 313.4 392.0C324.7 392.0 336.0 385.3 347.3 385.3C358.6 385.3 369.9 392.0 381.2 392.0C392.6 392.0 403.9 392.0 415.2 392.0C426.5 392.0 437.8 392.0 449.1 392.0C460.4 392.0 471.7 392.0 483.0 392.0C494.3 392.0 505.7 392.0 517.0 392.0C528.3 392.0 539.6 392.0 550.9 392.0C562.2 392.0 573.5 272.0 584.8 272.0C596.1 272.0 607.4 392.0 618.8 392.0C630.1 392.0 641.4 349.8 652.7 332.0C664.0 314.2 675.3 285.3 686.6 285.3C697.9 285.3 709.2 378.7 720.6 385.3C731.9 392.0 743.2 392.0 754.5 392.0C765.8 392.0 777.1 392.0 788.4 392.0C799.7 392.0 811.0 392.0 822.3 392.0C833.7 392.0 845.0 392.0 856.3 392.0C867.6 392.0 878.9 385.3 890.2 385.3C901.5 385.3 912.8 392.0 924.1 392.0C935.4 392.0 946.8 392.0 958.1 392.0C969.4 392.0 980.7 392.0 992.0 392.0L992.0 392L8.0 392Z" fill="url(#under)"/>
+<path class="line" d="M8.0 385.3C19.3 387.6 30.6 392.0 41.9 392.0C53.2 392.0 64.6 392.0 75.9 392.0C87.2 392.0 98.5 392.0 109.8 392.0C121.1 392.0 132.4 372.0 143.7 372.0C155.0 372.0 166.3 382.0 177.7 385.3C189.0 388.7 200.3 392.0 211.6 392.0C222.9 392.0 234.2 392.0 245.5 392.0C256.8 392.0 268.1 392.0 279.4 392.0C290.8 392.0 302.1 392.0 313.4 392.0C324.7 392.0 336.0 385.3 347.3 385.3C358.6 385.3 369.9 392.0 381.2 392.0C392.6 392.0 403.9 392.0 415.2 392.0C426.5 392.0 437.8 392.0 449.1 392.0C460.4 392.0 471.7 392.0 483.0 392.0C494.3 392.0 505.7 392.0 517.0 392.0C528.3 392.0 539.6 392.0 550.9 392.0C562.2 392.0 573.5 272.0 584.8 272.0C596.1 272.0 607.4 392.0 618.8 392.0C630.1 392.0 641.4 349.8 652.7 332.0C664.0 314.2 675.3 285.3 686.6 285.3C697.9 285.3 709.2 378.7 720.6 385.3C731.9 392.0 743.2 392.0 754.5 392.0C765.8 392.0 777.1 392.0 788.4 392.0C799.7 392.0 811.0 392.0 822.3 392.0C833.7 392.0 845.0 392.0 856.3 392.0C867.6 392.0 878.9 385.3 890.2 385.3C901.5 385.3 912.8 392.0 924.1 392.0C935.4 392.0 946.8 392.0 958.1 392.0C969.4 392.0 980.7 392.0 992.0 392.0" pathLength="1"/>
+<circle class="dot" cx="8.0" cy="385.3" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.20s"/>
+<circle class="dot" cx="41.9" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.25s"/>
 <circle class="dot" cx="75.9" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.31s"/>
 <circle class="dot" cx="109.8" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.36s"/>
-<circle class="dot" cx="143.7" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.41s"/>
-<text class="mono ax" x="143.7" y="415" text-anchor="middle">Dec 7</text>
-<circle class="dot" cx="177.7" cy="372.0" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.47s"/>
-<circle class="dot" cx="211.6" cy="385.3" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.52s"/>
+<text class="mono ax" x="109.8" y="415" text-anchor="middle">Dec 7</text>
+<circle class="dot" cx="143.7" cy="372.0" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.41s"/>
+<circle class="dot" cx="177.7" cy="385.3" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.47s"/>
+<circle class="dot" cx="211.6" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.52s"/>
 <circle class="dot" cx="245.5" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.57s"/>
 <circle class="dot" cx="279.4" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.63s"/>
 <circle class="dot" cx="313.4" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.68s"/>
-<circle class="dot" cx="347.3" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.73s"/>
-<circle class="dot" cx="381.2" cy="385.3" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.79s"/>
-<text class="mono ax" x="381.2" y="415" text-anchor="middle">Dec 14</text>
+<circle class="dot" cx="347.3" cy="385.3" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.73s"/>
+<text class="mono ax" x="347.3" y="415" text-anchor="middle">Dec 14</text>
+<circle class="dot" cx="381.2" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.79s"/>
 <circle class="dot" cx="415.2" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.84s"/>
 <circle class="dot" cx="449.1" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.89s"/>
 <circle class="dot" cx="483.0" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:0.95s"/>
 <circle class="dot" cx="517.0" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.00s"/>
 <circle class="dot" cx="550.9" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.05s"/>
-<circle class="dot" cx="584.8" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.11s"/>
-<circle class="dot" cx="618.8" cy="272.0" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.16s"/>
-<text class="mono ax" x="618.8" y="260.0" text-anchor="middle">18</text>
-<text class="mono ax" x="618.8" y="415" text-anchor="middle">Dec 21</text>
-<circle class="dot" cx="652.7" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.21s"/>
-<circle class="dot" cx="686.6" cy="332.0" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.27s"/>
-<circle class="dot" cx="720.6" cy="285.3" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.32s"/>
-<circle class="dot" cx="754.5" cy="385.3" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.37s"/>
+<circle class="dot" cx="584.8" cy="272.0" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.11s"/>
+<text class="mono ax" x="584.8" y="260.0" text-anchor="middle">18</text>
+<text class="mono ax" x="584.8" y="415" text-anchor="middle">Dec 21</text>
+<circle class="dot" cx="618.8" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.16s"/>
+<circle class="dot" cx="652.7" cy="332.0" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.21s"/>
+<circle class="dot" cx="686.6" cy="285.3" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.27s"/>
+<circle class="dot" cx="720.6" cy="385.3" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.32s"/>
+<circle class="dot" cx="754.5" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.37s"/>
 <circle class="dot" cx="788.4" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.43s"/>
 <circle class="dot" cx="822.3" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.48s"/>
+<text class="mono ax" x="822.3" y="415" text-anchor="middle">Dec 28</text>
 <circle class="dot" cx="856.3" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.53s"/>
-<text class="mono ax" x="856.3" y="415" text-anchor="middle">Dec 28</text>
-<circle class="dot" cx="890.2" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.59s"/>
-<circle class="dot" cx="924.1" cy="385.3" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.64s"/>
+<circle class="dot" cx="890.2" cy="385.3" r="3.6" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.59s"/>
+<circle class="dot" cx="924.1" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.64s"/>
 <circle class="dot" cx="958.1" cy="392.0" r="2.4" fill="#1f6b4f" stroke="#ffffff" stroke-width="1.5" style="animation-delay:1.69s"/>
 <circle class="dot" cx="992.0" cy="392.0" r="4" fill="#ffffff" stroke="#1f6b4f" stroke-width="2" style="animation-delay:1.75s"/>
 <text class="mono ax" x="1000" y="415" text-anchor="end">today</text>
